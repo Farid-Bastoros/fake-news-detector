@@ -1,0 +1,7 @@
+{
+  "accuracy": 0.9939123979213066,
+  "macro_f1": 0.9938999698439127,
+  "best_params": {
+    "clf__max_depth": null
+  }
+}

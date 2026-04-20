@@ -1,0 +1,28 @@
+{
+  "baseline_majority_val": {
+    "accuracy": 0.5229398663697105,
+    "macro_f1": 0.34337525592278445
+  },
+  "logreg_val": {
+    "accuracy": 0.9997030438010394,
+    "macro_f1": 0.9997024255038707
+  },
+  "linsvm_val": {
+    "accuracy": 1.0,
+    "macro_f1": 1.0
+  },
+  "rf_val": {
+    "accuracy": 0.9939123979213066,
+    "macro_f1": 0.9938999698439127
+  },
+  "gbt_val": {
+    "accuracy": 1.0,
+    "macro_f1": 1.0
+  },
+  "best_model": "linsvm",
+  "test": {
+    "accuracy": 1.0,
+    "macro_f1": 1.0,
+    "roc_auc": 1.0
+  }
+}
